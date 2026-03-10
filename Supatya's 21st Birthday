@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Supatya ❤️</title>
+
+<style>
+body {
+    background: #ffd6e7;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: #ff2e75;
+}
+
+.box {
+    margin-top: 100px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0px 0px 20px pink;
+}
+
+button {
+    background: pink;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: hotpink;
+    color: white;
+}
+</style>
+
+<script>
+function showMessage() {
+    document.getElementById("msg").innerHTML =
+    "Happy Birthday my darling Supatya ❤️<br><br>" +
+    "To my baby, my sayang, my love…<br><br>" +
+    "You are the cutest, sweetest, and most beautiful girl in my life.<br>" +
+    "Every moment with you makes my world happier.<br><br>" +
+    "Thank you for loving me, caring for me, and staying with me.<br><br>" +
+    "I promise to always protect you, make you smile, and love you more every day.<br><br>" +
+    "Enjoy your special day baby 🎂💕<br><br>" +
+    "Love always,<br>Jarod ❤️";
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>🎀 Happy Birthday Supatya 🎀</h1>
+
+<p>Scan complete… press the button baby 💕</p>
+
+<button onclick="showMessage()">Click here darling</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
